@@ -1,0 +1,26 @@
+# Env
+.env
+.env.local
+
+# Go
+api/tmp/
+api/*.exe
+api/*.out
+api/internal/platform/dbgen/*.go.bak
+
+# Node
+web/node_modules/
+web/.next/
+web/out/
+web/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
